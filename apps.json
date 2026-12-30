@@ -1,0 +1,35 @@
+{
+  "developer": {
+    "name": "Elhiba Games",
+    "email": "elhibamohamedamine@gmail.com",
+    "site": "https://elhiba.github.io"
+  },
+  "admob_publisher_id": "",
+  "apps": [
+    {
+      "slug": "charades-applause",
+      "name": "Charades Applause",
+      "package": "com.charadesapplause.party",
+      "tagline": "A charades party game: guess it on your forehead, or act it out.",
+      "platform": "Android",
+      "published": false,
+      "min_age": 13,
+      "effective_date": "2026-12-30",
+      "ads": true,
+      "stored_on_device": [
+        "decks and cards you create",
+        "your sound, vibration and round-length settings",
+        "which cards you have already seen",
+        "when you opened a bonus deck",
+        "your answer to the ad consent message, if you were shown one"
+      ],
+      "offline_note": "Most of the game works without a connection. Ads are not loaded while you are offline. Opening a bonus deck needs a connection.",
+      "faq": [
+        ["How do I play?", "Pick a deck, then choose \"On your forehead\" (friends give clues, you tilt the phone down for correct and up for pass) or \"Act it out\" (you mime the word and tap when your team gets it)."],
+        ["Tilting doesn't work on my phone.", "You can always tap instead: the right side of the screen for correct, the left side for pass."],
+        ["Why do some decks ask me to watch an ad?", "Four bonus decks open for 24 hours after one short ad. All other decks, and every deck you make yourself, never ask for an ad."],
+        ["Where are my own decks saved?", "Only on your phone. If you uninstall the app or clear its storage, they are removed."]
+      ]
+    }
+  ]
+}
