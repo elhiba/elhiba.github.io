@@ -89,6 +89,61 @@
           "In the app on your phone, and we cannot see them. If you uninstall the app or clear its storage, they are removed from the phone. If you use Android's backup, a copy may be kept in your own Google account."
         ]
       ]
+    },
+    {
+      "slug": "tally-badger",
+      "name": "Tally Badger",
+      "package": "com.tallybadger.dice",
+      "tagline": "A dice roller with a score pad, for board games, dice games and tabletop RPGs.",
+      "platform": "Android",
+      "published": false,
+      "min_age": 13,
+      "effective_date": "2027-01-01",
+      "ads": true,
+      "stored_on_device": [
+        "the player names you type in and the points on the score pad",
+        "your saved dice sets, with their names",
+        "your last 100 rolls, with the time of each",
+        "the dice on the table and which ones you hold",
+        "your settings: sound, vibration, shake to roll, screen, roll speed, dice style, table and last custom die",
+        "when you opened the bonus styles",
+        "your answer to the ad consent message, if you were shown one"
+      ],
+      "offline_note": "Rolling, saved sets, history and the score pad work without a connection. Ads are not loaded while you are offline. Opening the bonus styles needs a connection.",
+      "faq": [
+        [
+          "How do I roll only some of the dice?",
+          "Tap a die to hold it, then roll. Only the dice that are not held are rolled again. \"Release all\" lets them all go."
+        ],
+        [
+          "How do I roll with advantage or disadvantage?",
+          "Open Sets and tap \"D20 advantage\" or \"D20 disadvantage\". For any other roll, tap \"Keep all\" under the dice and choose how many of the highest or lowest dice count."
+        ],
+        [
+          "Are the rolls fair?",
+          "Yes. Each result is random, every side of a die has the same chance, and earlier rolls change nothing."
+        ],
+        [
+          "How do I correct a wrong score?",
+          "Tap Undo at the top of the score pad to take back the last points. To remove an older entry, tap the arrow beside the player's name."
+        ],
+        [
+          "Shaking the phone doesn't roll the dice, or rolls them too easily.",
+          "In Settings, check that \"Shake to roll\" is on and change the shake strength. You can always tap Roll instead."
+        ],
+        [
+          "When do ads appear?",
+          "A banner shows at the top of the Dice, Sets and Score screens. A full-screen ad can appear after you end a scored game, before the final ranking. Rolling dice never opens one."
+        ],
+        [
+          "Why do some dice styles and tables say \"Bonus\"?",
+          "Four dice styles and four tables open for 24 hours after one short ad. Classic and Berry dice, and the Slate and Graph paper tables, are always open."
+        ],
+        [
+          "Where are my names, scores and saved sets kept?",
+          "In the app on your phone, and we cannot see them. They are not part of Google's backup. If you uninstall the app or clear its storage, they are gone. When you set up a new phone directly from the old one, some phones may copy them across."
+        ]
+      ]
     }
   ]
 }
