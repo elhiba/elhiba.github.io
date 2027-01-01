@@ -193,6 +193,71 @@
           "Yes, all five modes do. Only ads, sharing a link and Google Play ratings need a connection."
         ]
       ]
+    },
+    {
+      "slug": "drawapotamus",
+      "name": "Drawapotamus",
+      "package": "com.drawapotamus.trace",
+      "tagline": "Turn a photo into an outline and trace it onto real paper, on a light box or through the camera.",
+      "platform": "Android",
+      "published": false,
+      "min_age": 13,
+      "effective_date": "2027-01-01",
+      "ads": true,
+      "stored_on_device": [
+        "a copy of the photo you are working on, and the picture of your finished drawing if you add one",
+        "outlines and result cards you save or finish, with their pictures and dates",
+        "the words you type to trace, while you work on them",
+        "your outline choices, such as crop, style, detail and line weight",
+        "your settings for tracing, keeping the screen on, sound and vibration",
+        "how many tracings you finished, and the first and last day you finished one",
+        "when you opened the extras, and when Google Play was last asked to show its rating card",
+        "which tips you have already seen",
+        "your answer to the ad consent message, if you were shown one"
+      ],
+      "offline_note": "Your own photos, Light box and Camera guide work without a connection. Ads are not loaded while you are offline. Opening the extras needs a connection.",
+      "faq": [
+        [
+          "How do I trace a photo?",
+          "Tap Photo and choose a picture, then crop to your subject. Pick a style and set the detail. Tap \"Trace it\" and choose Light box or Camera guide."
+        ],
+        [
+          "How does Light box work?",
+          "The outline fills a bright screen. Lay thin paper on top, fit the picture with two fingers and tap Lock. While it is locked, your hand can rest on the screen. To unlock, hold the round lock for two seconds. A dim room makes the lines easier to see."
+        ],
+        [
+          "How does Camera guide work?",
+          "Lay the phone across a tall glass or on a stack of books, so that the back camera looks down at your paper. The screen shows the paper with the outline on top. Look at the screen while you draw. The outline does not follow the paper, so keep both the phone and the paper still."
+        ],
+        [
+          "My outline looks messy. What can I do?",
+          "Crop closer to your subject and turn Detail down. Even light and a plain background give the best lines. For faces, use the Pencil style."
+        ],
+        [
+          "Are my photos uploaded?",
+          "No. Outlines are made on your phone. Photos and camera pictures stay in the app's private storage and we cannot see them. They leave the app only if you save them to your gallery or share them."
+        ],
+        [
+          "Why does the app ask for the camera?",
+          "For Camera guide and for taking a picture inside the app. You can say no: Light box and photos you already have work without it. You can change your answer later in Android's settings, under Permissions."
+        ],
+        [
+          "When do I see ads?",
+          "Never while you trace. A banner appears on the start screen, in Drawings and in My work. A full-screen ad can appear after some finished tracings, before your card. Your card is already saved by then."
+        ],
+        [
+          "What are the extras?",
+          "Two drawing packs (Cute doodles, Holidays & hearts), the Bold outline style and two card designs. One short, optional ad opens all of them for 24 hours. If you are online and no ad can be found, they open without one."
+        ],
+        [
+          "Where is my work saved, and how do I delete it?",
+          "In My work, on your phone only. Tap the three dots next to an item and choose Delete. There is no backup: if you uninstall the app or clear its storage, everything in My work is gone. Cards you saved to your gallery stay there."
+        ],
+        [
+          "Why is there no \"Save to gallery\" button?",
+          "It needs Android 10 or newer. On older phones, use Share instead."
+        ]
+      ]
     }
   ]
 }
