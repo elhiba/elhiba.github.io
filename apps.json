@@ -25,10 +25,69 @@
       ],
       "offline_note": "Most of the game works without a connection. Ads are not loaded while you are offline. Opening a bonus deck needs a connection.",
       "faq": [
-        ["How do I play?", "Pick a deck, then choose \"On your forehead\" (friends give clues, you tilt the phone down for correct and up for pass) or \"Act it out\" (you mime the word and tap when your team gets it)."],
-        ["Tilting doesn't work on my phone.", "You can always tap instead: the right side of the screen for correct, the left side for pass."],
-        ["Why do some decks ask me to watch an ad?", "Four bonus decks open for 24 hours after one short ad. All other decks, and every deck you make yourself, never ask for an ad."],
-        ["Where are my own decks saved?", "Only on your phone. If you uninstall the app or clear its storage, they are removed."]
+        [
+          "How do I play?",
+          "Pick a deck, then choose \"On your forehead\" (friends give clues, you tilt the phone down for correct and up for pass) or \"Act it out\" (you mime the word and tap when your team gets it)."
+        ],
+        [
+          "Tilting doesn't work on my phone.",
+          "You can always tap instead: the right side of the screen for correct, the left side for pass."
+        ],
+        [
+          "Why do some decks ask me to watch an ad?",
+          "Four bonus decks open for 24 hours after one short ad. All other decks, and every deck you make yourself, never ask for an ad."
+        ],
+        [
+          "Where are my own decks saved?",
+          "Only on your phone. If you uninstall the app or clear its storage, they are removed."
+        ]
+      ]
+    },
+    {
+      "slug": "playing-dumb",
+      "name": "Playing Dumb",
+      "package": "com.playingdumb.imposter",
+      "tagline": "An imposter party game for one phone: everyone knows the secret word, except one of you.",
+      "platform": "Android",
+      "published": false,
+      "min_age": 13,
+      "effective_date": "2027-01-01",
+      "ads": true,
+      "stored_on_device": [
+        "the player names you type in",
+        "word packs you create, with their words and hints",
+        "your game setup: chosen packs, number of imposters, hint and timer",
+        "your sound and vibration settings",
+        "which words you have already played",
+        "when you opened a bonus pack",
+        "your answer to the ad consent message, if you were shown one"
+      ],
+      "offline_note": "Most of the game works without a connection. Ads are not loaded while you are offline. Opening a bonus pack needs a connection.",
+      "faq": [
+        [
+          "How do I play?",
+          "Enter the players, pick one or more word packs and start. Pass the phone around: each player presses and holds to see their card. Everyone gets the same secret word except the imposter, who only gets a hint. Take turns saying one word about it, talk, vote, and reveal."
+        ],
+        [
+          "How many people do we need?",
+          "3 to 12, with one phone. You can play with two imposters from 6 players and with three from 9."
+        ],
+        [
+          "How does scoring work?",
+          "If the imposter is caught and can't name the word, every other player gets 1 point. If the imposter is caught but guesses the word, each imposter gets 1 point. If the group accuses the wrong person, each imposter gets 2 points."
+        ],
+        [
+          "The imposter was caught. Why is the word still hidden?",
+          "The imposter gets one last chance to say the word out loud. Tap \"Show the word\" after the guess, then answer whether it was right."
+        ],
+        [
+          "Why do some packs ask me to watch an ad?",
+          "Four bonus packs open for 24 hours after one short ad. All other packs, and every pack you write yourself, never ask for an ad."
+        ],
+        [
+          "Where are the names and my own packs saved?",
+          "In the app on your phone, and we cannot see them. If you uninstall the app or clear its storage, they are removed from the phone. If you use Android's backup, a copy may be kept in your own Google account."
+        ]
       ]
     }
   ]
