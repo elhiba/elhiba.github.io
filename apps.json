@@ -144,6 +144,55 @@
           "In the app on your phone, and we cannot see them. They are not part of Google's backup. If you uninstall the app or clear its storage, they are gone. When you set up a new phone directly from the old one, some phones may copy them across."
         ]
       ]
+    },
+    {
+      "slug": "finger-chooser",
+      "name": "Finger Chooser",
+      "package": "com.elhiba.fingerchooser",
+      "tagline": "Put your fingers on one screen and let the app pick who goes first, make teams, set the order or choose who answers.",
+      "platform": "Android",
+      "published": true,
+      "min_age": 13,
+      "effective_date": "2027-01-01",
+      "ads": true,
+      "stored_on_device": [
+        "your settings: number of winners, countdown, sound, vibration, keep screen awake and theme",
+        "the number of teams you chose",
+        "which prompt cards you have already seen",
+        "how many rounds you have finished, on how many days you played, the last day you played and the last day the app asked Google Play for a rating; these are used only to decide when to ask for a rating",
+        "your answer to the ad consent message, if you were shown one"
+      ],
+      "offline_note": "All five modes work without a connection. Ads are not loaded while you are offline.",
+      "faq": [
+        [
+          "How do I play?",
+          "Choose a mode, then have everyone hold one finger on the screen. Keep still through the countdown and the app picks at random. Lift all fingers to start again."
+        ],
+        [
+          "What are the five modes?",
+          "Pick chooses 1 to 7 winners. Spin uses an arrow to choose one. Teams splits the group into 2, 3 or 4 teams. Order gives everyone a place from first to last. Prompts shows a question or a light dare before the pick."
+        ],
+        [
+          "How many people can play?",
+          "At least two. The most depends on how many fingers your phone's touchscreen can detect at once."
+        ],
+        [
+          "One finger is not detected.",
+          "Lift all fingers and try again, away from the edges of the screen. Some phones detect only a few fingers, and some screen protectors or wet hands make it harder."
+        ],
+        [
+          "Why does the countdown start again?",
+          "It restarts whenever someone adds or lifts a finger, so that everyone on the screen is included."
+        ],
+        [
+          "Does the app read my fingerprint?",
+          "No. It only uses the position of each touch during a round, as any app with buttons does. Touches are not saved and not sent anywhere."
+        ],
+        [
+          "Does it work offline?",
+          "Yes, all five modes do. Only ads, sharing a link and Google Play ratings need a connection."
+        ]
+      ]
     }
   ]
 }
